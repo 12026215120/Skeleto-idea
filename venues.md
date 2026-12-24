@@ -36,3 +36,33 @@
 | TNNLS | IEEE Transactions on Neural Networks and Learning Systems | 期刊 | B |
 | PR | Pattern Recognition | 期刊 | B |
 | Neurocomputing | Neurocomputing | 期刊 | C |
+| CCIS | Communications in Computer and Information Science（Springer 会议论文集） | 会议 | 未收录 |
+| LNCS | Lecture Notes in Computer Science（Springer 会议论文集） | 会议 | 未收录 |
+| MCHM | International Workshop on Multimedia Computing for Health and Medicine | Workshop | 未收录 |
+| OCOT | International Conference on Optical Communication and Optoelectronic Technology | 会议 | 未收录 |
+| Applied Sciences | Applied Sciences（MDPI） | 期刊 | 未收录 |
+| Applied Soft Computing | Applied Soft Computing | 期刊 | 未收录 |
+| Electronics | Electronics（MDPI） | 期刊 | 未收录 |
+| ESWA | Expert Systems with Applications | 期刊 | 未收录 |
+| Frontiers in Neurorobotics | Frontiers in Neurorobotics | 期刊 | 未收录 |
+| IJPRAI | International Journal of Pattern Recognition and Artificial Intelligence | 期刊 | 未收录 |
+| IJIES | International Journal of Intelligent Engineering and Systems | 期刊 | 未收录 |
+| MTAP | Multimedia Tools and Applications | 期刊 | 未收录 |
+| Multimedia Systems | Multimedia Systems | 期刊 | 未收录 |
+| PRL | Pattern Recognition Letters | 期刊 | C |
+| SIVP | Signal, Image and Video Processing | 期刊 | 未收录 |
+| Research Square | Research Square（预印本平台） | 预印本 | — |
+| Zenodo | Zenodo（开放获取存储库） | 预印本 | — |
+| JVCIR | Journal of Visual Communication and Image Representation | 期刊 | 未收录 |
+| Complex Intell. Syst. | Complex & Intelligent Systems | 期刊 | 未收录 |
+| IJCNN | International Joint Conference on Neural Networks | 会议 | C |
+| IEEE TIM | IEEE Transactions on Instrumentation and Measurement | 期刊 | 未收录 |
+| SPIE | SPIE Conference Proceedings | 会议 | 未收录 |
+| KBS | Knowledge-Based Systems | 期刊 | 未收录 |
+| ICME | IEEE International Conference on Multimedia and Expo | 会议 | B |
+| EAAI | Engineering Applications of Artificial Intelligence | 期刊 | 未收录 |
+| 信号处理 | 信号处理（Journal of Signal Processing） | 期刊 | 未收录 |
+| Robotics CIM | Robotics and Computer-Integrated Manufacturing | 期刊 | 未收录 |
+| IEEE Access | IEEE Access | 期刊 | 未收录 |
+| IEEE SPL | IEEE Signal Processing Letters | 期刊 | 未收录 |
+| YAC | Youth Academic Annual Conference of Chinese Association of Automation | 会议 | 未收录 |
