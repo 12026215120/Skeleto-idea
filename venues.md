@@ -66,3 +66,4 @@
 | IEEE Access | IEEE Access | 期刊 | 未收录 |
 | IEEE SPL | IEEE Signal Processing Letters | 期刊 | 未收录 |
 | YAC | Youth Academic Annual Conference of Chinese Association of Automation | 会议 | 未收录 |
+| CVIU | Computer Vision and Image Understanding | 期刊 | 未收录 |

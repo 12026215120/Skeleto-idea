@@ -2,7 +2,7 @@
 
 - 论文条目、发表位置、链接及 🔥/⭐ 标记来自 [firework8/Awesome-Skeleton-based-Action-Recognition](https://github.com/firework8/Awesome-Skeleton-based-Action-Recognition)，原仓库采用 MIT License。
 - 本清单另外新增：任务标签、发表位置统计表、任务标签索引、发表位置全称对照；新增内容不改变原始条目的来源与归属。
-- 附录 C（`papers/pre-2024.md`）的 26 条 2024 年前条目来自整理者汇总的 `Skeleton_Action_Results(1).xlsx`，不属于原仓库内容，不计入正文条目与标签统计。
+- 附录 C（`papers/pre-2024.md`）的 28 条 2024 年前条目来自整理者汇总（含 `Skeleton_Action_Results(1).xlsx` 及人工补充），不属于原仓库内容，不计入正文条目与标签统计。
 
 ```text
 MIT License
